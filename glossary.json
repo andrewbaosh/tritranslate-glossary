@@ -1,0 +1,961 @@
+[
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Speedy",
+    "id" : "05FDD878-5933-0A05-8D75-50F0D1BB828D",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Keepall",
+    "id" : "D9D0C17A-807C-9FC8-5158-49F208F41740",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Alma",
+    "id" : "D634FB35-44B3-7C77-5EBC-73BDCC3BF4FF",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Neverfull",
+    "id" : "EED25480-9DFA-8CD5-665A-DC081572045D",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Onthego",
+    "id" : "6F2EF4A0-817C-9FC8-E7A6-7C2809F41740",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Capucines",
+    "id" : "D6D85F64-DAF4-8CD5-5E50-D7EC527C045D",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Twist",
+    "id" : "16BD79D0-44F3-1174-9E35-F158CC7B99FC",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Coussin",
+    "id" : "7FFAAAC9-857C-9FC8-F772-22410DF41740",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Lockit",
+    "id" : "81A9B108-5933-0A05-0921-3980D1BB828D",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Carryall",
+    "id" : "D58FCA3D-B934-78C8-5D07-42B531BCF040",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Pochette Métis",
+    "id" : "00E6ECE5-C46F-AC4A-886E-646D4CE724C2",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Pochette Accessoires",
+    "id" : "CB804836-1636-1094-4308-C0BE9EBE981C",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Multi Pochette Accessoires",
+    "id" : "F6AD2B62-8F3C-AA45-7E25-A3EA07B422CD",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Bumbag",
+    "id" : "A9189017-5933-0A05-2190-189FD1BB828D",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Loop",
+    "id" : "152AFD35-44B3-7C77-9DA2-75BDCC3BF4FF",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "GO-14",
+    "id" : "63677BD1-44F3-1174-EBEF-F359CC7B99FC",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Babylone",
+    "id" : "4717EECE-B634-78C8-CF9F-66463EBCF040",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Cluny",
+    "id" : "C62400D1-44F3-1174-4EAC-8859CC7B99FC",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Petite Malle",
+    "id" : "319AD5D2-B02A-1863-B912-5D5A38A290EB",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Saint Cloud",
+    "id" : "913DDC7E-81DD-167F-19B5-54F609559EF7",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Boulogne",
+    "id" : "56B0C16D-B334-78C8-DE38-49E53BBCF040",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Noé",
+    "id" : "E44FC235-44B3-7C77-6CC7-4ABDCC3BF4FF",
+    "source" : "remote"
+  },
+  {
+    "category" : "LV",
+    "enabled" : true,
+    "english" : "Wallet on Chain",
+    "id" : "84111A91-EA41-B0FE-0C99-921962C93876",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Birkin",
+    "id" : "02AB160C-4EB4-A452-8A23-9E84C63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Kelly",
+    "id" : "C479B873-869D-EFE3-4CF1-30FB0E15676B",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Constance",
+    "id" : "C1311F95-B0B5-8E96-49B9-971D383D061E",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Picotin",
+    "id" : "592C4C69-1257-79A9-D1A4-C4E19ADFF121",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Picotin Lock",
+    "id" : "420EC418-C18C-588A-CA86-4C904904D002",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Evelyne",
+    "id" : "FB430119-1757-79A9-73CB-89919FDFF121",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Garden Party",
+    "id" : "64421F49-10FB-A381-ECCA-97C198732B09",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Bolide",
+    "id" : "92E8BF0C-4EB4-A452-1A60-3784C63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Lindy",
+    "id" : "43AB8C73-869D-EFE3-CB23-04FB0E15676B",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Verrou",
+    "id" : "26B2B15E-4EB4-A452-AE3A-39D6C63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Roulis",
+    "id" : "8191D757-4EB4-A452-0919-5FDFC63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Halzan",
+    "id" : "41CFBD7F-4EB4-A452-C947-35F7C63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Hermès",
+    "enabled" : true,
+    "english" : "Herbag",
+    "id" : "6C35C97F-4EB4-A452-E4BD-41F7C63C2CDA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Classic Flap",
+    "id" : "69CC1CD7-8A2D-9707-E144-945F02A51F8F",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Le Boy",
+    "id" : "7F9B8020-4C34-B495-F713-08A8C4BC3C1D",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Gabrielle",
+    "id" : "ABEDC197-177D-A189-2365-491F9FF52901",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Coco Handle",
+    "id" : "9419C53B-BA42-79BA-1C91-4DB332CAF132",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Trendy CC",
+    "id" : "C035FC2F-DA6C-A189-48BD-74A752E42901",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "Reissue",
+    "id" : "24223768-48D7-784A-ACAA-BFE0C05FF0C2",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "WOC",
+    "id" : "2D7A684E-9009-ADC8-A5F2-E0C618812540",
+    "source" : "remote"
+  },
+  {
+    "category" : "Chanel",
+    "enabled" : true,
+    "english" : "GST",
+    "id" : "B236684E-9009-ADC8-3ABE-E0C618812540",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Lady Dior",
+    "id" : "5FFE9FD6-9677-EF82-D776-175E1EFF670A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Saddle",
+    "id" : "143ABB5F-3E1F-94CE-9CB2-33D7B6971C46",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Book Tote",
+    "id" : "4E7CBE41-D243-EF82-C6F4-36C95ACB670A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Bobby",
+    "id" : "D505A987-475F-B7C8-5D8D-210FCFD73F40",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Diorama",
+    "id" : "C4C1AEA3-87CC-5D8F-4C49-262B0F44D507",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "J'adior",
+    "id" : "C7F052F0-80CC-5D8F-4F78-DA780844D507",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Toujours",
+    "id" : "92B4B572-9287-C888-1A3C-3DFA1A0F4000",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Caro",
+    "id" : "CC5A2E60-9D7B-0D05-44D2-A6E815F3858D",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "30 Montaigne",
+    "id" : "6CD51314-2127-0482-E45D-9B9CA9AF8C0A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Dior",
+    "enabled" : true,
+    "english" : "Dior Vibe",
+    "id" : "5B7A7DD1-AD4D-EF82-D3F2-F55925C5670A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Marmont",
+    "id" : "620FC1D4-552C-2677-EA87-495CDDA4AEFF",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Dionysus",
+    "id" : "0294C2C5-B3CF-297F-8A1C-4A4D3B47A1F7",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Soho",
+    "id" : "BD6CE27B-CB12-85C8-35E4-6AF3439A0D40",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Sylvie",
+    "id" : "4022AC48-C03D-B532-C8AA-24C048B53DBA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Jackie 1961",
+    "id" : "7C1BB911-D6C2-6ED8-F493-31995E4AE650",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Diana",
+    "id" : "014F9F6C-3C6C-2ACB-89C7-17E4B4E4A243",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Ophidia",
+    "id" : "42B23F97-562C-2677-CA3A-B71FDEA4AEFF",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Padlock",
+    "id" : "C2FEF1FE-562C-2677-4A76-7976DEA4AEFF",
+    "source" : "remote"
+  },
+  {
+    "category" : "Gucci",
+    "enabled" : true,
+    "english" : "Bamboo",
+    "id" : "947D1661-C03D-B532-1CF5-9EE948B53DBA",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Galleria",
+    "id" : "8255958C-BD3C-6064-0ADD-1D0435B4E8EC",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Saffiano",
+    "id" : "28B341F7-343F-6064-A03B-C97FBCB7E8EC",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Cleo",
+    "id" : "447273BB-54EA-75B7-CCFA-FB33DC62FD3F",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Re-Edition 2005",
+    "id" : "B8A9ADA1-79C2-6A51-3021-2529F14AE2D9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Re-Edition 2000",
+    "id" : "B3A9ADA1-79C2-6A51-3B21-2529F14AE2D9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Symbole",
+    "id" : "9C238024-913A-9EE4-14AB-08AC19B2166C",
+    "source" : "remote"
+  },
+  {
+    "category" : "Prada",
+    "enabled" : true,
+    "english" : "Re-Nylon",
+    "id" : "554C49B6-233F-6064-DDC4-C13EABB7E8EC",
+    "source" : "remote"
+  },
+  {
+    "category" : "Bottega Veneta",
+    "enabled" : true,
+    "english" : "Cassette",
+    "id" : "9E9347EF-324D-1726-161B-CF67BAC59FAE",
+    "source" : "remote"
+  },
+  {
+    "category" : "Bottega Veneta",
+    "enabled" : true,
+    "english" : "Jodie",
+    "id" : "2D16DC2B-C853-7CFB-A59E-54A340DBF473",
+    "source" : "remote"
+  },
+  {
+    "category" : "Bottega Veneta",
+    "enabled" : true,
+    "english" : "Arco",
+    "id" : "077A4DF9-7655-BC07-8FF2-C571FEDD348F",
+    "source" : "remote"
+  },
+  {
+    "category" : "Bottega Veneta",
+    "enabled" : true,
+    "english" : "Padded Cassette",
+    "id" : "A07B5FF1-4ABF-E711-28F3-D779C2376F99",
+    "source" : "remote"
+  },
+  {
+    "category" : "Bottega Veneta",
+    "enabled" : true,
+    "english" : "Andiamo",
+    "id" : "7B2959AA-B78C-D38D-F3A1-D1223F045B05",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "LouLou",
+    "id" : "B3D9FA8F-1606-1E6A-3B51-72079E8E96E2",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Sunset",
+    "id" : "1557B4FE-1606-1E6A-9DDF-3C769E8E96E2",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Niki",
+    "id" : "3E611651-3564-40CC-B6E9-9ED9BDECC844",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Kate",
+    "id" : "38BB1051-3564-40CC-B033-98D9BDECC844",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Envelope",
+    "id" : "F19E5CA4-EB27-BC2B-7916-D42C63AF34A3",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Cassandra",
+    "id" : "4385D3E4-D590-4E8F-CB0D-5B6C5D18C607",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "College",
+    "id" : "EE2EB691-E3E8-E4BB-66A6-3E196B606C33",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Sac de Jour",
+    "id" : "530342EF-653C-A1D2-DB8B-CA67EDB4295A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Saint Laurent",
+    "enabled" : true,
+    "english" : "Manhattan",
+    "id" : "CF8A67F9-1E87-4E8F-4702-EF71960FC607",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Triomphe",
+    "id" : "31FA9C95-D7F4-F096-B972-141D5F7C781E",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Luggage",
+    "id" : "E59DC93B-80DD-8333-6D15-41B308550BBB",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Phantom",
+    "id" : "40143B2D-81DD-8333-C89C-B3A509550BBB",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Sangle",
+    "id" : "E3177899-F467-99D3-6B9F-F0117CEF115B",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Trio",
+    "id" : "2791DD9C-803B-4ECE-AF19-551408B3C646",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Tabou",
+    "id" : "4404C49C-1E12-50A9-CC8C-4C14969AD821",
+    "source" : "remote"
+  },
+  {
+    "category" : "Celine",
+    "enabled" : true,
+    "english" : "Big Bag",
+    "id" : "45C3DDD9-84DD-8333-CD4B-55510C550BBB",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "Baguette",
+    "id" : "503731D4-2CEE-EDA4-D8BF-B95CA466652C",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "Peekaboo",
+    "id" : "A5E91132-B1EE-EDA4-2D61-99BA3966652C",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "Sunshine",
+    "id" : "4C781298-53E9-EDA4-C4F0-9A10DB61652C",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "By the Way",
+    "id" : "2C068425-7500-0E92-A48E-0CADFD88861A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "First",
+    "id" : "07C53149-A63E-25CC-8F4D-B9C12EB6AD44",
+    "source" : "remote"
+  },
+  {
+    "category" : "Fendi",
+    "enabled" : true,
+    "english" : "Mon Tresor",
+    "id" : "C826B971-E14E-0C92-40AE-31F969C6841A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Puzzle",
+    "id" : "5F033256-078B-01C2-D78B-BADE8F03894A",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Hammock",
+    "id" : "15E8845C-E9F3-0515-9D60-0CD4617B8D9D",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Flamenco",
+    "id" : "1AC89D8D-0E29-BED9-9240-150586A13651",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Goya",
+    "id" : "658E5CC6-2BD7-9BC8-ED06-D44EA35F1340",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Gate",
+    "id" : "36725CC6-2BD7-9BC8-BEFA-D44EA35F1340",
+    "source" : "remote"
+  },
+  {
+    "category" : "Loewe",
+    "enabled" : true,
+    "english" : "Amazona",
+    "id" : "9C22D95C-EFF3-0515-14AA-51D4677B8D9D",
+    "source" : "remote"
+  },
+  {
+    "category" : "Balenciaga",
+    "enabled" : true,
+    "english" : "Hourglass",
+    "id" : "88F3AF4B-80C1-4431-007B-27C30849CCB9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Balenciaga",
+    "enabled" : true,
+    "english" : "Le Cagole",
+    "id" : "CC8CE721-21CC-4431-4404-6FA9A944CCB9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Balenciaga",
+    "enabled" : true,
+    "english" : "Neo Classic",
+    "id" : "74F403A3-CE99-5F2E-FC7C-8B2B4611D7A6",
+    "source" : "remote"
+  },
+  {
+    "category" : "Balenciaga",
+    "enabled" : true,
+    "english" : "Ville",
+    "id" : "EC416CE8-2BD3-815E-64C9-E460A35B09D6",
+    "source" : "remote"
+  },
+  {
+    "category" : "Givenchy",
+    "enabled" : true,
+    "english" : "Antigona",
+    "id" : "47D6CD06-7EFA-5F09-CF5E-458EF672D781",
+    "source" : "remote"
+  },
+  {
+    "category" : "Givenchy",
+    "enabled" : true,
+    "english" : "Pandora",
+    "id" : "BBC3C4EA-8BA0-BC55-334B-4C62032834DD",
+    "source" : "remote"
+  },
+  {
+    "category" : "Coach",
+    "enabled" : true,
+    "english" : "Tabby",
+    "id" : "A9C8ABBB-5A55-3BCE-2140-2333D2DDB346",
+    "source" : "remote"
+  },
+  {
+    "category" : "Coach",
+    "enabled" : true,
+    "english" : "Pillow Tabby",
+    "id" : "80641907-8490-CB91-08EC-918F0C184319",
+    "source" : "remote"
+  },
+  {
+    "category" : "Coach",
+    "enabled" : true,
+    "english" : "Rogue",
+    "id" : "997C4FBB-5A55-3BCE-11F4-C733D2DDB346",
+    "source" : "remote"
+  },
+  {
+    "category" : "Coach",
+    "enabled" : true,
+    "english" : "Cassie",
+    "id" : "2FE40441-AB56-9B93-A76C-8CC923DE131B",
+    "source" : "remote"
+  },
+  {
+    "category" : "Coach",
+    "enabled" : true,
+    "english" : "Rambler",
+    "id" : "1C431B0A-A6D4-FBF3-94CB-93822E5C737B",
+    "source" : "remote"
+  },
+  {
+    "category" : "Burberry",
+    "enabled" : true,
+    "english" : "TB Bag",
+    "id" : "46B91EA4-D482-2048-CE31-962C5C0AA8C0",
+    "source" : "remote"
+  },
+  {
+    "category" : "Burberry",
+    "enabled" : true,
+    "english" : "Lola",
+    "id" : "2E83DC3E-51AB-E868-A60B-54B6D92360E0",
+    "source" : "remote"
+  },
+  {
+    "category" : "Burberry",
+    "enabled" : true,
+    "english" : "Pocket Bag",
+    "id" : "96E9BB64-EE36-74D8-1E61-33EC66BEFC50",
+    "source" : "remote"
+  },
+  {
+    "category" : "Burberry",
+    "enabled" : true,
+    "english" : "Note Bag",
+    "id" : "C6EA9D2E-A2A8-3C5B-4E62-15A62A20B4D3",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Monogram",
+    "id" : "95E8C8CA-D7CF-AC8A-1D60-40425F472402",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Damier",
+    "id" : "073D0FC0-684E-F1CC-8FB5-8748E0C67944",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Damier Azur",
+    "id" : "A982279E-DF60-7C81-210A-AF1657E8F409",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Damier Ebene",
+    "id" : "86ECD07E-55BC-06CE-0E64-58F6DD348E46",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Damier Graphite",
+    "id" : "3BDE9339-0C93-4B4A-B356-1BB1841BC3C2",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Epi",
+    "id" : "7306D0C5-E727-9C51-FB8E-584D6FAF14D9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Taïga",
+    "id" : "A419922B-694E-F1CC-2C91-1AA3E1C67944",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Taurillon",
+    "id" : "4FC92DAE-3AA0-7BC0-C741-A526B228F348",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Vernis",
+    "id" : "0C2C572E-694E-F1CC-84A4-DFA6E1C67944",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Saffiano",
+    "id" : "DC455909-8FCF-AC8A-54CD-D18107472402",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Caviar",
+    "id" : "4BE3FEC3-684E-F1CC-C36B-764BE0C67944",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Lambskin",
+    "id" : "C6F39DE7-C1CF-AC8A-4E7B-156F49472402",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Calfskin",
+    "id" : "40B140B7-68CF-AC8A-C839-C83FE0472402",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Toile",
+    "id" : "B2A0C64F-39FE-07B8-3A28-4EC7B1768F30",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Clemence",
+    "id" : "513B64F0-6BCF-AC8A-D9B3-EC78E3472402",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Togo",
+    "id" : "6E2A1FE6-6692-2E71-E6A2-976EEE1AA6F9",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Epsom",
+    "id" : "79E8F748-39FE-07B8-F160-7FC0B1768F30",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Swift",
+    "id" : "82EAF44F-39FE-07B8-0A62-7CC7B1768F30",
+    "source" : "remote"
+  },
+  {
+    "category" : "Material\/Pattern",
+    "enabled" : true,
+    "english" : "Box",
+    "id" : "9E1BD0C5-E727-9C51-1693-584D6FAF14D9",
+    "source" : "remote"
+  }
+]
